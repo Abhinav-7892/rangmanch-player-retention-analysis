@@ -1,0 +1,27 @@
+{
+  "n_players": 100000,
+  "n_events": 2182620,
+  "returned_d4_d7_rate": 0.2822,
+  "churn_rate": 0.7178,
+  "exit_counts": {
+    "none": 48440,
+    "post_level_2_ad": 19435,
+    "tutorial_step_3": 18501,
+    "level_3_failure": 13624
+  },
+  "test_auc": 0.7854,
+  "test_accuracy": 0.7883,
+  "test_precision": 0.839,
+  "test_recall": 0.8725,
+  "majority_class_accuracy": 0.7178,
+  "confusion_matrix": [
+    [
+      4050,
+      3004
+    ],
+    [
+      2288,
+      15658
+    ]
+  ]
+}
